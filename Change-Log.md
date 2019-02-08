@@ -15,3 +15,82 @@ Advanced Rocketry
 Townbuilder
 
 **_Logo Update will occur as a (Minor Update)_** 
+
+***
+
+**v1.4**
+_Add 6 More Mods:_
+    Not Enough Items 1.8+
+    Not Enough Recipes
+    Not Enough Roofs
+    Integrated Dynamics
+    Reborn Storage
+    Roadworks
+    Building Gadgets
+    derfl007's Roads (Not Added-Error with Road Lanterns on World Load)
+    Update existing mods to latest version(s)
+    Include Map "The Earth"
+    Check Stability of Pack.
+    Update Logo
+    Release New Version
+
+***
+
+**V1.3(Hotfix)**
+Hotfix to fix error in mainmenu.json file for Custom Main Menu Mod.
+
+***
+
+**v1.3**
+Updates after this release will occur as needed when mods update or i change mods.
+
+_Added 8 Mods;_
+1. Weather, Storms & Torandoes
+2. Streams
+3. Clay World Ore Gen
+4. Defiled Lands
+5. Dooglamoo Worlds
+6. Snow Village
+7. Spooky Biomes
+8. Ocean Floor
+
+Optional Dependency
+Optifine
+Ancient Town Craft
+
+All other file(s) are listed as dependencies.
+
+***
+
+**v1.1-1.2**
+
+Removed 1 additional file and will be placed as Dependency
+Added Discord Suite (For Comm Needs in MP-MC)
+
+Added Streamy (For Streamers)
+
+_Optional Dependencies:_
+OptiFine_1.12.2_HD_U_E3.jar
+
+_Required Dependencies:_
+Ancient+TownCraft-0.83.jar
+
+All other file(s) are listed as dependencies.
+
+***
+
+**V1.1-1.1**
+
+Changed Version Format and added Dependencies with 1 Optional
+Current Package without Dependencies is 264 Mods. With Dependencies is 268 Mods.
+
+***
+
+**v1.6.1b**
+
+Removed json files that was causing errors
+Added additional info in Description.
+
+***
+
+**v0.99.9-1.6.1a Files are archived**
