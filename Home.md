@@ -26,14 +26,11 @@ _**Requirements:**_
     _**Minimum of 10GB (12Gb Preferred)**_
     _**MC 1.12.2 or Greater**_
 
-_**Mod List:**_
-Please See [Dependencies](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/relations/dependencies)!
+_**Mod List:**_  Please See [Dependencies](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/relations/dependencies)!
 
-Change log:
-See [Change Log Page](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/pages/changelog)!
+Change log:  See [Change Log Page](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/pages/changelog)!
 
-Ongoing:
-Updating of pack when mods update (Weekly/Monthly) as needed when updated by creator/author.
+Ongoing:  Updating of pack when mods update (Weekly/Monthly) as needed when updated by creator/author.
 
  
 
@@ -41,21 +38,21 @@ Updating of pack when mods update (Weekly/Monthly) as needed when updated by cre
 
   In This pack you Build, Mine and Explore to your Hearts desire. I've included all the Magic, Mech and Tech Mods that i feel work well together I've included, EnderIO, Galacticraft and Immersive Tech and Armoa's1997 Dimension Mod to name a few. I've included all of the Immersive Tech (except for "Immersive Railroad").
 
-You can build a Town, City or a Metropolis for yourself and/or friends to join. In-other words you have a WHOLE WORLD of Possibilities to choose from. The Only Limit is your Imagination.
+You can build a Town, City or a Metropolis for yourself and/or friends to join. In-other words you have a **WHOLE WORLD** of Possibilities to choose from. The Only Limit is your Imagination.
 
-Galacticraft give you the ability to travel to different Planets to Explore and build bases/cities on.
+**Galacticraft** give you the ability to travel to different Planets to Explore and build bases/cities on.
 
-Aroma's1997 Dimensions gives you a Mining World to Mine In.
+**Aroma's1997 Dimensions** gives you a Mining World to Mine In.
 
-Ancient Warfare Mod to add in different NPC's and Equipment and Buildings to add more locations to explore/control.
+**Ancient Warfare Mod** to add in different NPC's and Equipment and Buildings to add more locations to explore/control.
 
-Toro Quest that allows you to trade with different factions as your gain/lose reputation with those clans/factions.
+**Toro Quest** that allows you to trade with different factions as your gain/lose reputation with those clans/factions.
 
-Blood Magic, Astral Sorcery is also included for your Good/Evil Needs.
+**Blood Magic**,** Astral Sorcery** is also included for your Good/Evil Needs.
 
-Steve's Carts 2 and Railcraft are also included to aid and assist in your transportation needs. Build a work Stockyard(Freight Yard), Passenger Station and different Depots to transport all of your materials and friends to different locations around the map.
+**Steve's Carts 2** and **Railcraft** are also included to aid and assist in your transportation needs. Build a work Stockyard(Freight Yard), Passenger Station and different Depots to transport all of your materials and friends to different locations around the map.
 
-Pneumatic Craft:  Re-pressurized is added in to add machines that use Air pressure to work.
+**Pneumatic Craft:  Re-pressurized **is added in to add machines that use Air pressure to work.
 
 There is plenty of Magic, Mech and Tech to choose from to build all of your different Automated Machines to help smelt, refine and create all of your materials you will need to create from and build the storage to house all of your created material(s)
 
@@ -63,7 +60,7 @@ There is plenty of Magic, Mech and Tech to choose from to build all of your diff
 
 _ Extra Biome Mods to add to the Stock Biomes that comes with MineCraft 1.12.2._
 
- _World Generation Mods for a different World Gen than what comes with MC 1.12.2._
+_World Generation Mods for a different World Gen than what comes with MC 1.12.2._
 
 _******IMPORTANT SECTION******_
 
