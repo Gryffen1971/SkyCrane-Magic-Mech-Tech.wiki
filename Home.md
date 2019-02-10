@@ -4,19 +4,11 @@ Welcome to the SkyCrane-Magic-Mech-Tech wiki!
 
 _**SkyCrane Magic, Mech and Tech**_
 
-This is a mod-pack i created for my friend that Includes all of the Mech & Magic Mods with addition(s) of Tech to bring the mod count to 192 mods without dependents. With all the mods 198 total.
+This is a mod-pack i created for my friend that Includes all of the Mech & Magic Mods with addition(s) of Tech to bring the mod count to 252 mods with dependents. With all the mods 302 in-game total.
 
-This count of mods is before loading the game, once loaded it will top out at about almost 292 total. That is because some of the mods are packaged together as a single mod but, have more then 1 mod(s) within the "jar" file.
+This count of mods is before loading the game, once downloaded it will top out at 252 total for pack as-is.  With all the mods 302 in-game total.
 
-Please be sure to download the Required Dependent mods.
-
-Now i bring this Mod-Pack to you.
-
-This Mod-Pack is not for the Faint of Heart.
-
-Packed within this Mod-Pack is a lot of Mods for the New and Experienced Player of MC to enjoy.
-
-So, take your time and enjoy. :)
+That is because some of the mods are packaged together as a single mod but, have more then 1 mod(s) within the "jar" file.
 
 Custom Main Menu for our pack was created with textcraft
 
