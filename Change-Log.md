@@ -14,7 +14,7 @@ Advanced Inventory
 Advanced Rocketry
 Townbuilder
 
-**_Logo Update will occur as a (Minor Update)_** 
+**_Logo Update will occur in V1.6_** 
 
 ***
 
