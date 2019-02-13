@@ -4,13 +4,13 @@ Change mainmenu.json to show version of Pack instead of with Logo.
 ***
 
 _**v1.5.1 (In House)**_
-Update Logo for V1.6 Release. No release of Logo till v1.6 **(Completed)**
-Update Logo for v1.5 Release. Files not moved/updated with pack on latest release. **(Completed)**
-Test Project Red **(Completed)**
-Test Additional Project Red Mods **(Completed)**
-Test for Compatibility with other mods. **(Completed)**
-Removed "Project Red- Mechanical" at it's current version. **(Completed)**
-"Project Red" all other files are working fine **(Completed)**
+Update Logo for V1.6 Release. No release of Logo till v1.6 **(Completed)**  
+Update Logo for v1.5 Release. Files not moved/updated with pack on latest release. **(Completed)**  
+Test Project Red **(Completed)**  
+Test Additional Project Red Mods **(Completed)**  
+Test for Compatibility with other mods. **(Completed)**  
+Removed "Project Red- Mechanical" at it's current version. **(Completed)**  
+"Project Red" all other files are working fine **(Completed)**  
 
 ***
 
