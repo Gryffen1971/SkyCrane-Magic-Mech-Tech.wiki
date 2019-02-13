@@ -1,4 +1,4 @@
-v1.5.2 (In House)  
+_`**v1.5.2 (In House)**`_  
 Change mainmenu.json to show version of Pack instead of with Logo.  
 Change Radiant City Map from "Required Dependency" to "Optional Dependency"  
 
