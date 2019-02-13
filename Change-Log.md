@@ -6,7 +6,8 @@ Change Radiant City Map from "Required Dependency" to "Optional Dependency"
 ***
 
 _**v1.5.1 (In House)**_
-Update Logo for V1.6 Release. No release of Logo till v1.6 **(Completed)**  
+Update Logo for V1.6 Release. **(Completed)**  
+No release of Logo till v1.6 **(Completed)**  
 Update Logo for v1.5 Release. Files not moved/updated with pack on latest release. **(Completed)**  
 Test Project Red **(Completed)**  
 Test Additional Project Red Mods **(Completed)**  
