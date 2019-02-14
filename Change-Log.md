@@ -1,3 +1,14 @@
+V1.6 Changes:  
+  Added in all of the Project Red Mods Except for "Project Red Mechanical" Due to it being not compatible with "The Between Lands" while at it's current public release version.  
+  Will add later when compatible.  
+  Recommendation,  IF you wish to use "Project Red Mechanical" please disable and/or remove "The Between Lands". This way your MC will load and not throw an error due to incompatibility issues.  
+  Updated Logo for v1.6 Release  
+  Added info to Lower Left of Screen  
+  Updated MPBasic Info with proper syntax to locate my change log file and on-screen "What's New" Info. (Hopefully) If, not correctly showing please let me know by submitting a ticket(issue).  
+  Weekly Mod update.  
+
+***
+
 _**`v1.5.2 (In House)`**_  
 Change mainmenu.json to show version of Pack instead of with Logo.  
 Change Radiant City Map from "Required Dependency" to "Optional Dependency"  
