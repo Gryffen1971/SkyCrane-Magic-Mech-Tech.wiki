@@ -1,9 +1,9 @@
-V1.6 Changes:  
+_**V1.6 Changes:**_  
   Added in all of the Project Red Mods Except for "Project Red Mechanical" Due to it being not compatible with "The Between Lands" while at it's current public release version.  
     
 Will add later when compatible.  
     
-Recommendation,  IF you wish to use "Project Red Mechanical" please disable and/or remove "The Between Lands". This way your MC will load and not throw an error due to incompatibility issues.  
+_**`Recommendation,  IF you wish to use "Project Red Mechanical" please disable and/or remove "The Between Lands". This way your MC will load and not throw an error due to incompatibility issues.`**_  
   
 Updated Logo for v1.6 Release  
   
