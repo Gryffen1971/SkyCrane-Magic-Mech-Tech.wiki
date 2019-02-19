@@ -6,7 +6,7 @@ _**SkyCrane Magic, Mech and Tech**_
 
 This is a mod-pack i created for my friend that Includes all of the Mech & Magic Mods with addition(s) of Tech.
 
-Custom Main Menu for our pack was created with textcraft
+Custom Main Menu for our pack was created with [textcraft](https://textcraft.net/)
 
 _**Requirements:**_
 
