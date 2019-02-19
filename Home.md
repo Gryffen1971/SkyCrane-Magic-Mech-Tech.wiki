@@ -47,7 +47,7 @@ There is plenty of Magic, Mech and Tech to choose from to build all of your diff
 
 **Added in;**
 
-_ Extra Biome Mods to add to the Stock Biomes that comes with MineCraft 1.12.2._
+_Extra Biome Mods to add to the Stock Biomes that comes with MineCraft 1.12.2._
 
 _World Generation Mods for a different World Gen than what comes with MC 1.12.2._
 
