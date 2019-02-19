@@ -69,7 +69,7 @@ _**NO MOD(S), MAP(S), RESOURCE PACK(S) HAS/HAVE BEEN MODIFIED OR CHANGED IN ANYW
 
 _*****Please Make sure you visit there pages and give them a Thank You for there Hard Work and Time spent on Creation and Maintaining of there Mod(s), Map(s) and Resource Pack(s).*****_
 
-_**I do thank all of the creators for there hard work and time spent on there creations. **_
+_**I do thank all of the creators for there hard work and time spent on there creations.**_
 
 
 _**THANK YOU!**_
