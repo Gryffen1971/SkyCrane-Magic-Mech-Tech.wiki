@@ -1,3 +1,31 @@
+v1.7 Changes
+
+Updated:
+Mainmenu.json file. Forgot to update file before release.  
+Github Link, Version and Release Date.  
+Push Update to v1.7 a few days early.  
+Immersive Engineering - Required Dependency.  
+Not Included are the Maps in this Version. Please backup your saves!
+
+Addition of Mods:
+Biomes O' Plenty  
+Mine Together  
+Dynamic Trees  
+Dynamic Trees - Thaumic Compat  
+Galaxy Space - Galactic Craft Addon  
+Additional Structures
+Asmodeus Core  
+Hatchery  
+Mob Grinding Utils  
+Stargate Atlantiscraft  
+Rockhounding Mods (All)  
+Fossils and Archeology Revival  
+LLibrary (Required for Fossils and Archeology Revival)  
+Fauna and Ecology  
+Power Thingies  
+
+
+
 _**V1.6 Changes:**_  
   Added in all of the Project Red Mods Except for "Project Red Mechanical" Due to it being not compatible with "The Between Lands" while at it's current public release version.  
     
