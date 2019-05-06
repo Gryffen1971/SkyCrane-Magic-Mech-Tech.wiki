@@ -1,9 +1,9 @@
 **# Skycrane Magic, Mech and Tech Lite**
 
 ***
-_**V1.2.5 Minor Update**_  
-**Added 3 Mods  **
-**Updated Mod(s)  **  
+_**V1.2.5 Minor Update**_   
+**Added 3 Mods**  
+**Updated Mod(s)**   
 
 ***
 
