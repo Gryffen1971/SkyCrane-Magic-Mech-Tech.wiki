@@ -14,7 +14,7 @@ _**V1.2.0 **_
 ***
 
 _**V1.1  **_  
-**Added 3 Mods  **  
+**Added 3 Mods**  
 **FTB Utilities: Backups**  
 **Thermal Expansion**  
 **Thermal Foundation**    
