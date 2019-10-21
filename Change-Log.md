@@ -1,22 +1,22 @@
-v2.0 Change Log
+**v2.0 Change Log**
 
 1. Update of Mods
 Please ensure that ALL Required Dependency's are downloaded before loading your world.
 
-V1.9 Changelog
+**V1.9 Change Log**
 
 1. Moved Thermal Expansion to "Required Dependency"
 2. Last Update of pack until Replacement mods for those that are not available
 3. If, mods are available for MC1.14.4 i will update pack to that version.
 
-V1.8 Changes
+**V1.8 Change Log**
 
 Update of all mods!
 Addition of Factory Tech Mod. (Suggested by strannicx) Many Thanks for the suggestion.
 Update of json file for Custom Main Menu.
 To be added at later date (WIP) Textures for this pack and lite version.
 
-v1.7 Changes
+**v1.7 Change Log**
 
 Updated:
 Mainmenu.json file. Forgot to update file before release.  
@@ -44,7 +44,8 @@ Power Thingies
 
 
 
-_**V1.6 Changes:**_  
+_**V1.6 Change Log**_ 
+ 
   Added in all of the Project Red Mods Except for "Project Red Mechanical" Due to it being not compatible with "The Between Lands" while at it's current public release version.  
     
 Will add later when compatible.  
@@ -61,14 +62,16 @@ Weekly Mod update.
 
 ***
 
-_**`v1.5.2 (In House)`**_  
+_**`v1.5.2 Change Log(In House)**_
+  
 Change mainmenu.json to show version of Pack instead of with Logo.  
 Change Radiant City Map from "Required Dependency" to "Optional Dependency"  
 
 
 ***
 
-_**`v1.5.1 (In House)`**_ 
+_**`v1.5.1 Change Log(In House)**_ 
+
 Update Logo for V1.6 Release. **(Completed)**  
 No release of Logo till v1.6 **(Completed)**  
 Update Logo for v1.5 Release. Files not moved/updated with pack on latest release. **(Completed)**  
@@ -80,7 +83,8 @@ Removed "Project Red- Mechanical" at it's current version. **(Completed)**
 
 ***
 
-**V1.5**  
+**V1.5 Change Log**
+  
 Update of Mods  
 Update of Forge  
 
@@ -100,7 +104,7 @@ Townbuilder
 
 ***
 
-**v1.4**  
+**v1.4 Change Log**  
 
 _Add 6 More Mods:_  
     Not Enough Items 1.8+  
@@ -119,12 +123,14 @@ _Add 6 More Mods:_
 
 ***
 
-**V1.3(Hotfix)**  
+**V1.3(Hotfix) Change Log**
+  
 Hotfix to fix error in mainmenu.json file for Custom Main Menu Mod.  
 
 ***
 
-**v1.3**  
+**v1.3 Change Log**
+  
 Updates after this release will occur as needed when mods update or i change mods.  
 
 _Added 8 Mods;_  
@@ -145,7 +151,7 @@ All other file(s) are listed as dependencies.
 
 ***  
 
-**v1.1-1.2**  
+**v1.1-1.2 Change Logs**  
 
 Removed 1 additional file and will be placed as Dependency  
 Added Discord Suite (For Comm Needs in MP-MC)  
@@ -162,14 +168,14 @@ All other file(s) are listed as dependencies.
 
 ***
 
-**V1.1-1.1**  
+**V1.1-1.1 Change Logs**  
 
 Changed Version Format and added Dependencies with 1 Optional  
 Current Package without Dependencies is 264 Mods. With Dependencies is 268 Mods.  
 
 ***
 
-**v1.6.1b**  
+**v1.6.1b Change Log (In House)**  
 
 Removed json files that was causing errors  
 Added additional info in Description.  
