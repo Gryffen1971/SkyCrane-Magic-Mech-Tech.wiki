@@ -1,3 +1,21 @@
+v2.0 Change Log
+
+1. Update of Mods
+Please ensure that ALL Required Dependency's are downloaded before loading your world.
+
+V1.9 Changelog
+
+1. Moved Thermal Expansion to "Required Dependency"
+2. Last Update of pack until Replacement mods for those that are not available
+3. If, mods are available for MC1.14.4 i will update pack to that version.
+
+V1.8 Changes
+
+Update of all mods!
+Addition of Factory Tech Mod. (Suggested by strannicx) Many Thanks for the suggestion.
+Update of json file for Custom Main Menu.
+To be added at later date (WIP) Textures for this pack and lite version.
+
 v1.7 Changes
 
 Updated:
