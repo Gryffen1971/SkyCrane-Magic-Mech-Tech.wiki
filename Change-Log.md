@@ -1,7 +1,7 @@
 **V2.1 Change Log**  
 
 1. Update of Mods  
-2. **Addition of 2 New Mods**  
+2. **Addition of 2 New Mods (Per Request)**  
 _Logistics Bridges_  
 _Logistics Pipes_  
 
@@ -21,8 +21,8 @@ Please ensure that ALL Required Dependency's are downloaded before loading your 
 **V1.8 Change Log**
 
 Update of all mods!
-Addition of Factory Tech Mod. (Suggested by strannicx) Many Thanks for the suggestion.
-Update of json file for Custom Main Menu.
+Addition of Factory Tech Mod. (Suggested by strannicx) Many Thanks for the suggestion.  
+Update of json file for Custom Main Menu.  
 To be added at later date (WIP) Textures for this pack and lite version.
 
 **v1.7 Change Log**
@@ -32,7 +32,8 @@ Mainmenu.json file. Forgot to update file before release.
 Github Link, Version and Release Date.  
 Push Update to v1.7 a few days early.  
 Immersive Engineering - Required Dependency.  
-Not Included are the Maps in this Version. Please backup your saves!
+Not Included are the Maps in this Version.  
+_**Please backup your saves!**_
 
 Addition of Mods:
 Biomes O' Plenty  
