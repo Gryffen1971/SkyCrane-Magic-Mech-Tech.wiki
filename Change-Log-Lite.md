@@ -1,4 +1,12 @@
-**# Skycrane Magic, Mech and Tech Lite**
+**Skycrane Magic, Mech and Tech Lite**
+
+***
+
+**V1.6 Change Log**  
+
+Update of Mods  
+
+***
 
 **v1.5 Change Log**
 
