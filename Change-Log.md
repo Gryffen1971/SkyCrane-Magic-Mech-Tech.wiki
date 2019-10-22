@@ -1,6 +1,15 @@
+**V2.1 Change Log**  
+
+1. Update of Mods  
+2. **Addition of 2 New Mods**  
+_Logistics Bridges_  
+_Logistics Pipes_  
+
+***
+
 **v2.0 Change Log**
 
-1. Update of Mods
+1. Update of Mods  
 Please ensure that ALL Required Dependency's are downloaded before loading your world.
 
 **V1.9 Change Log**
