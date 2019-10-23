@@ -1,3 +1,28 @@
+_**V2.1.5 (Hot Fix)**_  
+!Backup Your Worlds. This Hot Fix has Major Changes!  
+!Important Please Read for All of The Changes Made!
+
+**Mods Removed:**  
+Galacticraft Core (Removed due to being Unavailable on Twitch App)  
+Galacticraft Planets (Removed due to being Unavailable on Twitch App)  
+Galaxy Space (Galacticraft)  
+Rockhounding Mod:  Core (Removed due to being Currently in a Beta-Release State)  
+Rockhounding Mod:  Chemistry  
+Rockhounding Mod:  Rocks  
+Rockhounding Mod:  Surface  
+Game Stages
+
+**Mods Added:**  
+Thermal Conversion  
+Thermal Cultivation  
+Thermal Innovation  
+Thermal Solars  
+Thermal Tinkering  
+Thermal Logistics  
+Any problems and or requests with this Mod-Pack please go to our GitHub page and submit your issues and/or requests.
+
+***
+
 **V2.1 Change Log**  
 
 1. Update of Mods  
