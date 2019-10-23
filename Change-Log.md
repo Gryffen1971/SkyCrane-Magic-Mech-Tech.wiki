@@ -12,11 +12,15 @@ _Logistics Pipes_
 1. Update of Mods  
 Please ensure that ALL Required Dependency's are downloaded before loading your world.
 
+***
+
 **V1.9 Change Log**
 
 1. Moved Thermal Expansion to "Required Dependency"
 2. Last Update of pack until Replacement mods for those that are not available
 3. If, mods are available for MC1.14.4 i will update pack to that version.
+
+***
 
 **V1.8 Change Log**
 
@@ -24,6 +28,8 @@ Update of all mods!
 Addition of Factory Tech Mod. (Suggested by strannicx) Many Thanks for the suggestion.  
 Update of json file for Custom Main Menu.  
 To be added at later date (WIP) Textures for this pack and lite version.
+
+***
 
 **v1.7 Change Log**
 
@@ -52,7 +58,7 @@ LLibrary (Required for Fossils and Archeology Revival)
 Fauna and Ecology  
 Power Thingies  
 
-
+***
 
 _**V1.6 Change Log**_ 
  
@@ -76,7 +82,6 @@ _**`v1.5.2 Change Log(In House)**_
   
 Change mainmenu.json to show version of Pack instead of with Logo.  
 Change Radiant City Map from "Required Dependency" to "Optional Dependency"  
-
 
 ***
 
