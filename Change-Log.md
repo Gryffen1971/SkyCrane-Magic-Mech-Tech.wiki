@@ -1,3 +1,25 @@
+_**V2.1.6 (Hot Fix 2)**_  
+_**Critical Update**_
+
+**Additional Mods were removed:**  
+Asmodeus Core  
+Mcdoodle Core  
+
+Due to an oversight on my part these were left behind. Both of those mods were Dependent on the Galacticraft Mod which is not available for download on the Twitch App.  
+
+Also, both Mods that have been removed are also not available for download on the Twitch App. So, they are gone also.  
+
+_**Both previous updates (v2.1 & V2.1.5 (Hot Fix)) have been downgraded to Beta Status due to this issue.**_
+
+_**All mods as of this upload have been updated (Oct 25th, 2019 3:32pm)**_  
+
+Again, please make sure _**ALL DEPENDENCY'S**_ are download before starting you game.  
+
+Hopefully this fixes the problem.
+
+
+***
+
 _**V2.1.5 (Hot Fix)**_  
 !Backup Your Worlds. This Hot Fix has Major Changes!  
 !Important Please Read for All of The Changes Made!
