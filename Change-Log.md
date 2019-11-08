@@ -1,3 +1,11 @@
+_**V2.2**_  
+**_Regular Update (11/9/2019)_**  
+Added a another Resource Pack  
+  Seasons 3D by:  CreatorLabs  
+Updated all mods  
+Both Maps (Newport City and The Earth) are still included.  
+
+***
 _**V2.1.6 (Hot Fix 2)**_  
 _**Critical Update**_
 
