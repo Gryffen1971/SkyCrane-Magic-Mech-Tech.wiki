@@ -15,7 +15,7 @@ _**Minimum of 10GB (12Gb Preferred)**_
 _**MC 1.12.2 or Greater**_  
 _**Optifine is required for Additional Video Settings**_  
 
-_**Mod List:**_  Please See [Dependencies](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/relations/dependencies)!
+_**Mod List:**_  Please See [Dependencies](https://www.curseforge.com/minecraft/modpacks/skycrane-magic-mech-and-tech/relations/dependencies)!
 
 Change log:  See [Change Log Page](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/pages/changelog)!
 
