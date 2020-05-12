@@ -15,7 +15,9 @@ _**Minimum of 10GB (12Gb Preferred)**_
 _**MC 1.12.2 or Greater**_  
 _**Optifine is required for Additional Video Settings**_  
 
-_**Mod List:**_  Please See [Dependencies](https://www.curseforge.com/minecraft/modpacks/skycrane-magic-mech-and-tech/relations/dependencies)!
+_**Mod List For Main Pack:**_  Please See [Dependencies](https://www.curseforge.com/minecraft/modpacks/skycrane-magic-mech-and-tech/relations/dependencies)!
+  
+_**Mod List For Lite Pack:**_  Please See [Dependencies](https://www.curseforge.com/minecraft/modpacks/skycrane-magic-mech-tech-lite/relations/dependencies)!  
 
 Change log:  See [Change Log Page](https://minecraft.curseforge.com/projects/skycrane-magic-mech-and-tech/pages/changelog)!
 
@@ -23,7 +25,7 @@ Ongoing:  Updating of pack when mods update (Weekly/Monthly) as needed when upda
 
  
 
-**This pack is not for low-end computers (a.k.a. "Potatoes") with less the 10Gb Ram.**
+**Our Main pack is not for low-end computers (a.k.a. "Potatoes") with less the 10Gb Ram.**
 
   In This pack you Build, Mine and Explore to your Hearts desire. I've included all the Magic, Mech and Tech Mods that i feel work well together I've included, EnderIO, Galacticraft and Immersive Tech and Armoa's1997 Dimension Mod to name a few. I've included all of the Immersive Tech (except for "Immersive Railroad").
 
