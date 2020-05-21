@@ -1,4 +1,10 @@
-  
+**v2.0 Change Log**  
+Addition of 1 mod:  Advent of Ascension (Nevermine)  
+Update of Mods, json  
+
+***
+
+
 **v1.9 Change Log**  
 Update of Mods
 ***
