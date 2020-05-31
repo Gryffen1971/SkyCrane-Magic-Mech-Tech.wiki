@@ -1,3 +1,12 @@
+  
+
+***
+  
+**v2.5**  
+**_Minor Update_**  
+(5/30/2020)
+***
+  
 _**v2.4**_  
 _**Removal of Journey Maps. (Not Available on Twitch)**_  
 **Add Xaero's Minimap and World Map as replacement**  
